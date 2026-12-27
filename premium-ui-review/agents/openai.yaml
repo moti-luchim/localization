@@ -1,0 +1,4 @@
+interface:
+  display_name: "Premium UI Review"
+  short_description: "Review and refine purposeful web interfaces"
+  default_prompt: "Review this UI for clarity, consistency, accessibility and interaction quality."
