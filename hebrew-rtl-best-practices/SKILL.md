@@ -7,6 +7,10 @@ compatibility: Works with Claude Code, Claude.ai, Cursor. No network required.
 
 # Hebrew RTL Best Practices
 
+## Related review skill
+
+Use `premium-ui-review` when available for cross-screen visual and interaction quality, including loading states, responsive layouts and evidence-based acceptance checks. Keep the directional implementation guidance here.
+
 ## Instructions
 
 ### Step 1: Set Up Document Direction
