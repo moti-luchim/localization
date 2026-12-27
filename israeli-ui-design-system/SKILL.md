@@ -8,6 +8,10 @@ license: MIT
 
 Works with React, Vue, Angular, and vanilla HTML/CSS. No network required for core patterns. Recommended with Storybook for component development.
 
+## Related review skill
+
+For visual cleanup, cross-screen consistency, interaction quality, and before-release evidence, use `premium-ui-review` when available. It complements the design tokens and components below.
+
 ## Instructions
 
 ### Step 1: Choose Hebrew Font Pairings
