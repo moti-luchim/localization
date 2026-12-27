@@ -17,6 +17,7 @@ Part of [Skills IL](https://github.com/skills-il) — curated AI agent skills fo
 | [hebrew-tailwind-preset](./hebrew-tailwind-preset/) | Tailwind CSS v4 RTL configuration. Dir variants, Hebrew font stacks, logical property utilities (ms-/me-). | -- | `rtl-config.md` |
 | [israeli-accessibility-compliance](./israeli-accessibility-compliance/) | Israeli web accessibility per IS 5568 standard and WCAG 2.1 AA. Hebrew screen readers, RTL ARIA patterns, legal requirements. | `audit_a11y.py` | `is-5568.md` |
 | [israeli-ui-design-system](./israeli-ui-design-system/) | RTL-first UI components and design tokens. Hebrew font pairings, gov.il design patterns, Israeli form layouts. | -- | `hebrew-typography.md` |
+| [premium-ui-review](./premium-ui-review/) | Review and refine purposeful UI, with concise copy, consistent components, stable behavior, RTL and accessibility checks. | -- | `acceptance.md` |
 | [shabbat-aware-scheduler](./shabbat-aware-scheduler/) | Schedule around Shabbat, Israeli holidays (chagim), and Hebrew calendar. HebCal API, Israeli business hours (Sun-Thu). | `check_shabbat.py` | `israeli-holiday-calendar.md` |
 
 ## Install
