@@ -6,6 +6,10 @@ license: MIT
 
 # Hebrew Content Writer
 
+## Related review skill
+
+For interface-wide microcopy and visual hierarchy review, use `premium-ui-review` when available. Preserve helpful error recovery, accessible labels and essential guidance while removing redundant UI copy.
+
 ## Instructions
 
 ### Step 1: Identify Content Type and Register
